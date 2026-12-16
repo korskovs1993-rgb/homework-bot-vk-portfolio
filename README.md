@@ -1,1 +1,2 @@
-# homework-bot-vk-portfolio
+# homework_bot-vk
+python VK bot
